@@ -19,6 +19,12 @@ I turn complex domain rules into tools people can use. My work spans React and N
 
 ## 🚀 Featured public work
 
+### 🔎 [Minimal RAG API](https://github.com/Erick-Alen/minimal-rag-api) — Grounded document Q&A with local models
+
+A local Python FastAPI service for indexing PDF and UTF-8 text documents into PostgreSQL (`pgvector`) and answering questions with passage-level citations. It uses local `llama.cpp` servers for embeddings and generation, verifies that cited quotes appear in retrieved passages before returning an answer, and abstains when evidence is missing. The repository includes layered modules, deterministic tests, Docker Compose setup, and retrieval/chunking benchmarks.
+
+`Python · FastAPI · PostgreSQL · pgvector · llama.cpp · Docker`
+
 ### 🎙️ [OpenWhispr contribution](https://github.com/OpenWhispr/openwhispr/pull/3330) — Clear feedback when a local model falls back to CPU
 
 OpenWhispr can keep a local model running on CPU after Vulkan runs out of GPU memory. My open pull request adds a notification and persistent warning so users can see why generation slowed down and which backend is active. It includes focused tests and manual reproductions with two model sizes.
